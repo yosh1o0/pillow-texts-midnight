@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "u up? you've drooled on me for three years and still call the mattress 'supportive'."
+LINE = "we need to talk. you hug me, drool on me, then flip me over like I'm the one who got too warm."
 
 
 def main() -> None:
